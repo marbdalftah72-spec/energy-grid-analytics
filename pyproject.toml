@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "energy-grid-analytics"
+version = "1.0.0"
+description = "Stdlib-only energy grid telemetry analytics: ingestion, forecasting, billing, alerts, reporting"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ammar — AI Engineer" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+energy-grid = "energy_grid_analytics.cli:main"
+
+[tool.setuptools]
+packages = ["energy_grid_analytics"]

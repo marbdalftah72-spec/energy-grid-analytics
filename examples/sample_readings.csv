@@ -1,0 +1,4 @@
+meter_id,timestamp,energy_kwh,power_kw,voltage_v,current_a,power_factor,frequency_hz,quality,node_id
+METER-001,2026-01-01T00:00:00+00:00,2.1,2.1,231,9.1,0.96,50.01,good,NODE-001
+METER-001,2026-01-01T01:00:00+00:00,1.8,1.8,229,7.9,0.95,49.99,good,NODE-001
+METER-002,2026-01-01T00:00:00+00:00,3.4,3.4,232,14.7,0.97,50.02,good,NODE-002
