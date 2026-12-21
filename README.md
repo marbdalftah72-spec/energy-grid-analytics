@@ -83,3 +83,14 @@ python -m unittest discover -s tests -v
 ```
 
 50+ unit tests cover every subsystem. License: MIT (see `LICENSE`).
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Energy Grid Analytics cover](https://capsule-render.vercel.app/api?type=waving&color=0:f7971e,100:ffd200&height=160&section=header&text=Energy%20Grid%20Analytics&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Energy Grid Analytics repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=energy-grid-analytics&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
