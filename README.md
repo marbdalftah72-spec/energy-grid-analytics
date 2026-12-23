@@ -12,7 +12,7 @@ No third-party packages, no network calls. Python 3.10+.
 ## Quick start
 
 ```bash
-cd project29-energy-grid-analytics
+cd energy-grid-analytics
 python -m energy_grid_analytics demo
 python -m energy_grid_analytics demo --format markdown --meters 10 --days 14
 python -m energy_grid_analytics summary
